@@ -1,4 +1,4 @@
-# How to configure Vehicle Attachment
+# How to configure Ladders Reborn
 ***
 ## config.json
 
