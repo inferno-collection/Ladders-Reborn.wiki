@@ -1,0 +1,7 @@
+* [Home](https://github.com/inferno-collection/Ladders-Reborn/wiki)
+* [Installation Guide](https://github.com/inferno-collection/Ladders-Reborn/wiki/Installation-Guide)
+* [Command List](https://github.com/inferno-collection/Ladders-Reborn/wiki/Command-List)
+* [Tutorials](https://github.com/inferno-collection/Ladders-Reborn/wiki/Tutorials)
+  * [Configuring the resource](https://github.com/inferno-collection/Ladders-Reborn/wiki/Configuring-the-resource)
+* [Advanced Tutorials](https://github.com/inferno-collection/Ladders-Reborn/wiki/Advanced-Tutorials)
+  * [Triggering events from external resource](https://github.com/inferno-collection/Ladders-Reborn/wiki/Triggering-events-from-external-resource)
